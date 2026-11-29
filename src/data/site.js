@@ -21,6 +21,13 @@ export const photos = [
   { src: '/images/work/driveway-home.webp', alt: 'Warm white roofline lights on a home set back from a long driveway' },
 ];
 
+// Home page grid: warm white first, one multicolor install last.
+// City pages keep rotating through `photos`, so they stay warm white.
+export const homePhotos = [
+  ...photos.filter((p) => p.src !== '/images/work/driveway-home.webp'),
+  { src: '/images/work/seattle-multicolor-roofline.webp', alt: 'Multicolor lights on the gables, windows and front door of a Seattle home' },
+];
+
 export const included = [
   {
     title: 'Commercial grade lights',

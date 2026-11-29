@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Hero, Section, Included, PhotoGrid, Steps, Faq, QuoteSection, Reviews, InstallDetails, AreasList } from '@/components/Blocks';
-import { BUSINESS_NAME, faqs, serviceAreas, serviceSchema, SITE_URL } from '@/data/site';
+import { BUSINESS_NAME, faqs, homePhotos, serviceAreas, serviceSchema, SITE_URL } from '@/data/site';
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -55,7 +55,7 @@ const HomePage = () => (
     </Section>
 
     <Section id="photos" title="Recent installs" intro="Real homes we lit up around the Seattle area." alt>
-      <PhotoGrid />
+      <PhotoGrid items={homePhotos} />
     </Section>
 
     <Section title="What clients say">
