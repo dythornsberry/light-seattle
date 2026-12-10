@@ -200,7 +200,7 @@ export const cities = [
     areas: ['Old Town', 'Harbour Pointe', 'Chennault Beach', 'Olympus Terrace'],
     faqs: [
       { q: 'Do you come all the way up to Mukilteo?', a: 'Yes. We install in Mukilteo all season, along with Edmonds and Lynnwood.' },
-      { q: 'Do you work with HOA rules?', a: 'Yes. Lights go up with clips that come off clean at takedown. If your HOA has dates, just let us know.' },
+      { q: 'Do you work with HOA rules?', a: 'Yes. If your HOA has rules about dates or colors, tell us and we plan the install around them. Clips come off clean at takedown.' },
     ],
   },
   {
