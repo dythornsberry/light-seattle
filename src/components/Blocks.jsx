@@ -34,7 +34,10 @@ export const Hero = ({ title, sub }) => (
           <Phone className="w-4 h-4" /> {PHONE_DISPLAY}
         </a>
       </div>
-      <p className="mt-5 text-sm text-white/75">Licensed, bonded and insured. Same day quotes by text. Most homes lit up within a week of booking.</p>
+      <a href={REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white hover:underline">
+        <span className="text-amber-400" aria-hidden="true">★★★★★</span> 5.0 on Google · 12 reviews
+      </a>
+      <p className="mt-2 text-sm text-white/75">Licensed, bonded and insured. Same day quotes by text. Next-day installs available.</p>
     </div>
   </section>
 );

@@ -579,7 +579,7 @@ function ContactForm({ isMinimal = false }) {
             >
               <div className="text-center mb-6">
                 <h3 className="text-lg font-semibold text-foreground">Your address</h3>
-                <p className="text-sm text-muted-foreground">Most homes get lit up within a week of booking</p>
+                <p className="text-sm text-muted-foreground">Next-day installs available</p>
               </div>
               <div className="relative" ref={suggestionsListRef}>
                 <label htmlFor="street_address" className="form-label">Street Address*</label>
@@ -702,12 +702,12 @@ function ContactForm({ isMinimal = false }) {
                     <Label htmlFor="time-asap" className="cursor-pointer text-sm">ASAP</Label>
                   </div>
                   <div className="flex items-center space-x-2 border border-border rounded-lg px-3 py-2 hover:border-primary/50 transition-colors">
-                    <RadioGroupItem value="November" id="time-nov" />
-                    <Label htmlFor="time-nov" className="cursor-pointer text-sm">November</Label>
+                    <RadioGroupItem value="This week" id="time-nov" />
+                    <Label htmlFor="time-nov" className="cursor-pointer text-sm">This week</Label>
                   </div>
                   <div className="flex items-center space-x-2 border border-border rounded-lg px-3 py-2 hover:border-primary/50 transition-colors">
-                    <RadioGroupItem value="Early December" id="time-dec" />
-                    <Label htmlFor="time-dec" className="cursor-pointer text-sm">Early December</Label>
+                    <RadioGroupItem value="Before Christmas" id="time-dec" />
+                    <Label htmlFor="time-dec" className="cursor-pointer text-sm">Before Christmas</Label>
                   </div>
                   <div className="flex items-center space-x-2 border border-border rounded-lg px-3 py-2 hover:border-primary/50 transition-colors">
                     <RadioGroupItem value="Next year" id="time-next" />

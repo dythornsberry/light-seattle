@@ -77,7 +77,7 @@ export const steps = [
 export const faqs = [
   {
     q: 'When will my lights go up?',
-    a: 'Installs run October through early December and crews are routed by neighborhood. A heads up text with a two day window goes out the week before. Wreaths go up the first week of November.',
+    a: 'Installs run October through December. Next-day installs are available once you approve your quote, and we text you to confirm the time.',
   },
   {
     q: 'How does the quote work?',
