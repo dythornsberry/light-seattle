@@ -413,11 +413,11 @@ function ContactForm({ isMinimal = false }) {
   const handleAddressKeyDown = (e) => {
     // Let the base handler deal with arrow keys and suggestion selection first
     if (handleAddressKeyDownBase(e)) return;
-    // If Enter and no suggestion highlighted, advance step
+    // This is the last step, so Enter only checks the fields. Going to a next step here blanked the form.
     if (e.key === 'Enter') {
       e.preventDefault();
       setShowSuggestions(false);
-      handleNext();
+      validateStep(1);
     }
   };
 
